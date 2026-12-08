@@ -17,8 +17,8 @@ Status: DRAFT. Hook lines are options to choose from; scripts are beats, not fin
 | Session | Date | Filming | Notes |
 |---|---|---|---|
 | A | Mon 7 Dec | Day 5 baseline photos (first, in morning light); Day 1 and Day 3 talking heads | Baseline first while light and routine are at their most consistent |
-| B | Wed 9 Dec | Day 6 and Day 7 talking heads and screen captures | Sources for Day 6 and Day 7 verified before this session |
-| C | Fri 11 Dec | Graphics for Day 2 and Day 4 (no filming); buffer talking heads for week 2 | Graphics need sources verified first |
+| B | Wed 9 Dec | Day 4, Day 6 and Day 7 talking heads and screen captures | Sources for Days 4, 6 and 7 verified before this session. Filmed here so Day 4 can be edited before it posts on 11 Dec |
+| C | Fri 11 Dec | Graphics for Day 2 (no filming); buffer talking heads for week 2 | Day 2 sources verified first |
 
 ---
 
@@ -78,18 +78,27 @@ Status: DRAFT. Hook lines are options to choose from; scripts are beats, not fin
 
 ---
 
-## Day 4 · Carousel · Graphics only · Session C
-**Post date:** 11 Dec · **Pillar:** Looksmaxxing, sorted · **Slides:** 6
+## Day 4 · Reel · Talking head · Session B
+**Post date:** 11 Dec · **Pillar:** Looksmaxxing, sorted · **Length:** about 50 seconds
+**Change:** moved from a carousel to a talking head at your request. Filmed on 9 Dec so there's time to edit before posting.
 
-1. **Cover:** "Mewing: what the evidence supports and what it doesn't."
-2. **What's claimed:** the common claims, summarised fairly. Don't name individual creators.
-3. **What's been studied:** [sources to verify].
-4. **What's hype:** claims with no evidence behind them.
-5. **My verdict:** labelled "My opinion" at the top.
-6. **Sources:** every source listed with a short note on what it shows.
+**Before filming:** verify every claim in beats 2 to 4 with content-research-and-sourcing. Don't name individual creators.
 
-**Design:** text-led, no face. A simple scale or colour key for "evidence level" is optional.
-**Check before design:** every claim on slides 3 and 4 has a verified source. If a claim can't be sourced, cut it.
+**Hook options:**
+1. "Mewing: what the evidence supports, and what it doesn't."
+2. "Everyone online has a view on mewing. Here's what I found when I checked."
+
+**Beats:**
+1. Hook, to camera (5 sec).
+2. What's claimed, summarised fairly (10 sec).
+3. What's been studied, with sources on screen (12 sec).
+4. What's hype: claims with no evidence behind them (10 sec).
+5. My verdict, opening with "My opinion" (8 sec).
+6. Close: "The sources are in the caption" (5 sec).
+
+**On-screen text:** a source card for each claim in beats 3 and 4. A "My opinion" label on beat 5.
+**Shots:** talking head, locked off, with source cards overlaid. Optional: a simple evidence-level graphic.
+**Check before filming:** every claim has a verified source. If a claim can't be sourced, cut it. The verdict is labelled as opinion.
 
 ---
 
@@ -163,9 +172,9 @@ Status: DRAFT. Hook lines are options to choose from; scripts are beats, not fin
 ## Week 1 checklist
 - [ ] Baseline photos taken and originals saved (Session A, Day 5)
 - [ ] Day 1 and Day 3 talking heads filmed (Session A)
-- [ ] Day 6 and Day 7 sources verified before Session B
-- [ ] Day 6 and Day 7 talking heads filmed (Session B)
-- [ ] Day 2 and Day 4 sources verified before Session C
-- [ ] Day 2 and Day 4 graphics made (Session C)
+- [ ] Day 4, Day 6 and Day 7 sources verified before Session B
+- [ ] Day 4, Day 6 and Day 7 talking heads filmed (Session B)
+- [ ] Day 2 sources verified before Session C
+- [ ] Day 2 graphics made (Session C)
 - [ ] Buffer talking heads for week 2 (Session C)
 - [ ] No clinic or clinician named or shown in any post
